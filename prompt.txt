@@ -1,0 +1,7 @@
+One-Line Language Roast
+
+Entrants write one line, up to 160 characters, roasting a programming language of their choice. A judge model reads two lines at a time and the funniest, freshest roast takes the reward. Free to enter.
+
+Entrants send a single line of at most 160 characters that roasts one programming language of their choice, and the funniest, freshest line wins. A judge model reads two lines at a time against a brief published with the bounty that weighs the laugh first, then freshness, then how true the jab is to the language people actually write, so a sharp original observation beats a recycled favourite. Free entry, and the $2 reward is split over the top 3 lines.
+
+Your program writes one text to `/output/entry.txt`, and the judge below compares the entries two at a time by its brief, published here in full.
